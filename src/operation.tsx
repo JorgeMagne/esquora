@@ -527,7 +527,7 @@ function ConditionDetail({ operation, tranche }: { operation: Operation; tranche
         {action === 'refund' && signer && <>
           <p>Si se devuelve el tramo completo, recibirás <strong>{money(net)}</strong> después de comisiones.</p>
           <button className="button primary" type="button" onClick={() => open({ kind: 'refund' }, 'Pedir devolución',
-            'El importe seguirá protegido mientras el desarrollador responde y el tercero designado resuelve.', 'Devolución solicitada.')} >
+            'El importe seguirá protegido mientras el desarrollador responde.', 'Devolución solicitada.')} >
             Pedir devolución<ArrowRight size={18} aria-hidden="true" /></button>
         </>}
         {action === 'refund-response' && <form className="stack" onSubmit={task.submit(async () => {
@@ -574,7 +574,7 @@ function ConditionDetail({ operation, tranche }: { operation: Operation; tranche
           setSubmitted('Observación registrada. El desarrollador puede presentar documentos actualizados.')
           await query.invalidateQueries({ queryKey: ['/ops/' + id] })
         } else {
-          open({ kind: 'dispute', reason }, 'Confirmar desacuerdo', 'El tramo quedará protegido mientras el tercero designado decide.', 'Desacuerdo abierto.')
+          open({ kind: 'dispute', reason }, 'Confirmar desacuerdo', 'El tramo seguirá protegido hasta que el desacuerdo se resuelva.', 'Desacuerdo abierto.')
         }
         setForm(null)
       })}>

@@ -100,7 +100,7 @@ function CasesHome() {
 function DeveloperHome() {
   const projects = read<Project[]>('/projects')
   const operations = read<OperationSummary[]>('/ops')
-  const platformFee = useSession().data?.config.feeBps ?? 90
+  const platformFee = useSession().data?.config.feeBps ?? 100
   const totals = projects.data?.reduce((result, project) => ({
     held: result.held + project.stats.held,
     released: result.released + project.stats.released,

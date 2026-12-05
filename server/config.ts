@@ -28,7 +28,7 @@ export const POLLAR_SECRET_KEY = process.env.POLLAR_SECRET_KEY ?? ''
 export const POLLAR_SERVER_URL = (process.env.POLLAR_SERVER_URL ?? 'https://server.api.pollar.xyz').replace(/\/$/, '')
 export const ESQUORA_RESOLVER_EMAIL = process.env.ESQUORA_RESOLVER_EMAIL?.trim().toLowerCase() || ''
 
-export const PLATFORM_FEE_BPS = Number(process.env.PLATFORM_FEE_BPS ?? 90)
+export const PLATFORM_FEE_BPS = Number(process.env.PLATFORM_FEE_BPS ?? 100)
 export { TW_FEE_BPS } from '../shared/fees.ts'
 // Referencia del BCB del 17-11-2026 para el proveedor simulado.
 export const BOB_PER_USDC = Number(process.env.ANCHOR_BOB_PER_USDC ?? 11.70)

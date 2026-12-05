@@ -5,6 +5,20 @@
   <img src="diseno/marca/esquora-sobre-fondo-claro.svg" width="220" alt="Logo de ESQUORA">
 </picture>
 
+## In English
+
+ESQUORA is an escrow for real estate pre-sale down payments in Bolivia, built on Stellar. The buyer's down payment goes into a Trustless Work escrow created for that purchase. It is released to the developer only when a construction milestone is shown and the buyer confirms it. If the milestone is not met, the money goes back to the buyer.
+
+- **Status.** One of the two winning projects of the National Startups Hackathon by Stellar, November 2026. The [testnet version](https://esquora-production.up.railway.app/) is online and anyone can try it with an email and a code.
+- **Stack.** Stellar, USDC, Trustless Work multi-release escrows and Pollar wallets. ESQUORA deploys no contracts of its own.
+- **Fee.** 1% for ESQUORA plus 0.3% for Trustless Work, taken from each amount that is released or refunded.
+- **Evidence.** The team has completed 19 full reservations on testnet. Five of them are [documented below](#evidencia-en-stellar-testnet) with every transaction on stellar.expert. They were run with the prototype fee of 0.9%.
+- **Team.** ScaleNova. Jorge Magne, Vladimir Chura, Rodrigo Beltran and Gina Villanueva.
+
+The rest of this document is in Spanish.
+
+## En español
+
 ESQUORA permite reservar una unidad inmobiliaria en preventa y condicionar el cobro del anticipo a un avance verificable. El comprador compromete el dinero, el promotor comprueba que está depositado y ambos pueden consultar el comprobante de cada movimiento.
 
 **Etapa: prototipo público.** La demo está desplegada y se entra con un correo y un código, sin instalar nada. El pago bancario en bolivianos y la conversión se simulan. El depósito en USDC de prueba, el cobro y la devolución se registran en **Stellar Testnet**. El contrato retiene el saldo. Las personas designadas revisan los documentos y el avance de obra.
@@ -138,7 +152,7 @@ Para trabajar **solo en la página pública**, usa `npm run dev:web` y abre `/co
 | `APP_URL`, `PORT` | Origen público de la aplicación y puerto de la API. Valores locales en [.env.example](.env.example). |
 | `DATA_DIR` | Directorio persistente. Por defecto, `./data`. Contiene `esquora.db`, adjuntos y claves de servicio generadas localmente. |
 | `ANCHOR_BOB_PER_USDC`, `ANCHOR_INITIAL_CENTS` | Cotización del banco simulado y reserva inicial del proveedor, en centavos de USDC de prueba. Con reserva inicial cero, el proveedor repone fondos cuando hace falta. |
-| `PLATFORM_FEE_BPS` | Comisión de ESQUORA en puntos básicos. El valor predeterminado de 90 equivale al 0,9 %. |
+| `PLATFORM_FEE_BPS` | Comisión de ESQUORA en puntos básicos. El valor predeterminado de 100 equivale al 1 %. |
 | `ESQUORA_RESOLVER_EMAIL` | Habilita el mandato opcional con el correo de una cuenta de tercero activa, distinta de las partes y de la cuenta que percibe comisiones. |
 
 ## Pruebas y recorrido en Testnet
@@ -157,7 +171,7 @@ Para el ensayo de red, configura las credenciales y establece `ESQUORA_RUN_TESTN
 
 El equipo completó **19 reservas de prueba de punta a punta** en Stellar Testnet. Parte de ellas se hizo desde la demo desplegada y en otros entornos, por lo que no todas constan en este repositorio. Como ejemplo, las cinco siguientes se documentan con todos sus comprobantes. Cada enlace abre el explorador público y se puede comprobar sin cuenta.
 
-En todas, de cada importe liquidado se descuenta **0,9 % para ESQUORA** y **0,3 % para Trustless Work**. Los importes son USDC de prueba, sin valor monetario.
+Estas reservas se hicieron con la comisión del prototipo. De cada importe liquidado se descontó **0,9 % para ESQUORA** y **0,3 % para Trustless Work**. La comisión vigente de ESQUORA es 1 %. Los importes son USDC de prueba, sin valor monetario.
 
 | Ejemplo | Fecha | Depósito | Desenlace | Contrato | Depósito | Salida |
 | --- | --- | ---: | --- | --- | --- | --- |
@@ -238,7 +252,7 @@ Conserva el directorio de datos completo entre despliegues. Antes de migrar una 
 
 ## Mercado y modelo de ingresos
 
-ESQUORA cobra **0,9 % del importe liquidado**. La comisión se descuenta en el cobro y en la devolución, así que la paga quien recibe el dinero: el promotor, el comprador o ambos si hay reparto. El modelo es **B2B2C**: el comprador pide la protección y el promotor la ofrece en su sala de ventas.
+ESQUORA cobra **1 % del importe liquidado**, más el 0,3 % del contrato de Trustless Work. La comisión se descuenta en el cobro y en la devolución, así que la paga quien recibe el dinero: el promotor, el comprador o ambos si hay reparto. El modelo es **B2B2C**: el comprador pide la protección y el promotor la ofrece en su sala de ventas.
 
 La cuenta del mercado, para departamentos en preventa en toda Bolivia:
 
@@ -247,8 +261,8 @@ La cuenta del mercado, para departamentos en preventa en toda Bolivia:
 | Compras al año con adelanto antes de la entrega | Unas 2.100 | 7.029 departamentos más cada año entre los censos 2012 y 2024, con 30 % comprados en preventa |
 | Adelanto medio | USD 12.200 | 20 % de un precio mediano de USD 61.000 en 277 anuncios |
 | Adelantos al año | USD 25,7 millones | 7.029 × 30 % × USD 61.000 × 20 % |
-| Ingreso anual potencial, solo con la inicial | USD 230.600 | 2.100 × USD 12.200 × 0,9 % |
-| Ingreso anual potencial, con toda la compra por hitos | USD 1.152.900 | 2.100 × USD 61.000 × 0,9 % |
+| Ingreso anual potencial, solo con la inicial | USD 256.200 | 2.100 × USD 12.200 × 1 % |
+| Ingreso anual potencial, con toda la compra por hitos | USD 1.281.000 | 2.100 × USD 61.000 × 1 % |
 
 Son estimaciones del equipo y cuentan solo departamentos. Terrenos, casas y lotes se suman aparte. [Supuestos y cálculo](investigacion-esquora/RESERVAS-INICIALES-Y-PERJUICIO-2026-11-21.md) · [Cuantificación nacional](investigacion-esquora/CUANTIFICACION-NACIONAL-ANTICIPOS.md)
 
@@ -258,10 +272,10 @@ Son estimaciones del equipo y cuentan solo departamentos. Terrenos, casas y lote
 
 - **Cierra reservas que hoy se caen.** El comprador que duda en adelantar dinero reserva cuando ve que su adelanto queda protegido. El promotor llega además a compradores de otras ciudades, que firman y depositan a distancia.
 - **Cobra con el hito que él mismo ofreció.** El dinero se libera con la condición que ya figura en su oferta, como el acta de inicio de obra.
-- **No tiene costo de entrada.** Abrir una reserva no cuesta nada y no hay mensualidad. El 0,9 % se descuenta cuando el dinero llega a su destino.
+- **No tiene costo de entrada.** Abrir una reserva no cuesta nada y no hay mensualidad. El 1 % se descuenta cuando el dinero llega a su destino.
 - **Protege cada reserva, no el proyecto entero.** El fideicomiso bancario se estructura a medida para un proyecto. El modelo registrado en ASFI que revisamos prevé un cargo único de estructuración, una mensualidad fija y gastos por cada pago, y los tarifarios bancarios consultados no publican un precio para una reserva individual. Una reserva en ESQUORA se abre desde el celular en minutos. [Comparación con los bancos](investigacion-esquora/BANCOS-Y-COMPRADORES-EN-BOLIVIA.md)
 
-**La comisión en una devolución.** La comisión se cobra cuando el dinero llega a su destino, también cuando vuelve al comprador. En ese caso el comprador recupera el 98,8 % de su adelanto y conoce ese importe antes de depositar.
+**La comisión en una devolución.** La comisión se cobra cuando el dinero llega a su destino, también cuando vuelve al comprador. En ese caso el comprador recupera el 98,7 % de su adelanto y conoce ese importe antes de depositar.
 
 ## Validación con compradores y una promotora
 
@@ -289,7 +303,7 @@ Esa rampa entrega USDC en Polygon y Pollar lo lleva a Stellar con el puente CCTP
 **Dependencias antes de mover dinero real.**
 
 - **Marco regulatorio.** Las normas que lo permiten ya están vigentes y se resumen en [Marco legal en Bolivia](#marco-legal-en-bolivia). La conversión entre bolivianos y USDC queda a cargo de un proveedor autorizado, no de ESQUORA.
-- **Costo de conversión.** El 0,9 % no es el costo total para el usuario. La conversión entre bolivianos y USDC se cotiza aparte.
+- **Costo de conversión.** El 1 % no es el costo total para el usuario. La conversión entre bolivianos y USDC se cotiza aparte.
 - **Devoluciones.** Un adelanto puede volver semanas después, con otra cotización. El acuerdo debe decir quién asume esa diferencia.
 
 ## Marco legal en Bolivia
@@ -327,13 +341,13 @@ Al crear el acuerdo, las partes eligen una de dos modalidades. En ninguna de las
 | Qué hace | Revisa el expediente y firma la resolución documentada. Con esa firma se ejecuta el reparto. | Recibe los documentos con los que las partes resolvieron su desacuerdo por la vía que ellas eligieron. Verifica que sean auténticos, que estén vigentes y que se apliquen a esa reserva. Si lo permiten, libera el dinero al promotor o lo devuelve al comprador. |
 | Qué pasa si falta algo | El dinero sigue protegido en el contrato. | El dinero sigue protegido hasta que las partes aporten una instrucción verificable. |
 | Qué responsabilidad asume | Responde como mandatario. Debe cumplir el encargo o resarcir el daño, actuar con diligencia, e informar y rendir cuentas a las partes (Código Civil, arts. 814, 815 y 817). | La misma. Sus términos limitan su actuación a ejecutar una instrucción documentada. |
-| Cuánto cuesta | Sin cargo adicional de ESQUORA. Rige la comisión del 0,9 % sobre el importe liquidado. El honorario de esa persona, si lo hay, lo pactan las partes con ella. | Sin cargo adicional. Rige la misma comisión del 0,9 % sobre el importe liquidado. |
+| Cuánto cuesta | Sin cargo adicional de ESQUORA. Rige la comisión del 1 % sobre el importe liquidado. El honorario de esa persona, si lo hay, lo pactan las partes con ella. | Sin cargo adicional. Rige la misma comisión del 1 % sobre el importe liquidado. |
 
 ESQUORA no resuelve la disputa. Las partes la resuelven de común acuerdo o por la vía que fijaron en su contrato, y ESQUORA ejecuta lo que ese resultado indica. [Términos del mandato](shared/resolution-terms.ts)
 
 ## Equipo y aportes
 
-ScaleNova, Bolivia. National Startups Hackathon by Stellar.
+ScaleNova, Bolivia. Proyecto ganador de la National Startups Hackathon by Stellar, noviembre de 2026.
 
 | Integrante | Formación | Aporte en ESQUORA |
 | --- | --- | --- |
@@ -341,8 +355,6 @@ ScaleNova, Bolivia. National Startups Hackathon by Stellar.
 | Vladimir Chura | Ingeniero en desarrollo de software | Coordinó la dirección técnica del producto, con foco en la arquitectura, el modelo de datos y los flujos de usuario. |
 | Rodrigo Beltran | Ingeniero en informática | Coordinó la dirección técnica del producto, con foco en el recorrido de punta a punta y las pruebas de calidad. |
 | Gina Villanueva | Ingeniera comercial, con maestría en inteligencia artificial aplicada a las empresas | Investigó el mercado y las necesidades del comprador, y orientó la experiencia de uso para que la reserva se entienda sin tecnicismos. |
-| Milka Beltran | Ingeniera comercial | Lleva el frente comercial de ESQUORA, con el modelo de ingresos, la relación con promotoras y todo lo relacionado con criptoactivos. |
-
 El código se publicó desde una sola cuenta. La dirección técnica, las pruebas, la investigación y el frente comercial se trabajaron en equipo.
 
 Dónde está el trabajo de cada área:
