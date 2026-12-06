@@ -284,7 +284,7 @@ Conversaciones del equipo con personas reales, en noviembre de 2026.
 | Grupo | Cuántos | Dónde | Resultado |
 | --- | ---: | --- | --- |
 | Personas que piensan comprar o invertir en preventa | 5 | 3 en Oruro y 2 en Santa Cruz | A las cinco les interesó. Cuatro dijeron que usarían ESQUORA para proteger su inversión. La quinta pidió entender mejor cómo funciona antes de decidir. |
-| Promotoras | 6 | Oruro, La Paz y Cochabamba | Las seis firmaron una carta de intención para evaluar un piloto de ESQUORA. Dijeron que la desconfianza del comprador es lo que más les cuesta vencer. |
+| Promotoras | 6 | Oruro, La Paz y Cochabamba | Las seis firmaron una [carta de intención](docs/ESQUORA-cartas-de-intencion.pdf) para evaluar un piloto de ESQUORA. Dijeron que la desconfianza del comprador es lo que más les cuesta vencer. |
 
 El perfil de cada persona, qué busca y qué le preocupa están en las [notas de las entrevistas](investigacion-esquora/ENTREVISTAS.md).
 

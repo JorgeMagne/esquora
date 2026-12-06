@@ -9,7 +9,7 @@ Fueron conversaciones informales conducidas por Jorge Magne. No se grabaron. Lo 
 | Grupo | Cuántos | Dónde | Resultado |
 | --- | ---: | --- | --- |
 | Personas que piensan comprar o invertir en preventa | 5 | 3 en Oruro y 2 en Santa Cruz | A las cinco les interesó. Cuatro dijeron que usarían ESQUORA para proteger su inversión. La quinta pidió entender mejor cómo funciona antes de decidir. |
-| Promotoras | 6 | Oruro, La Paz y Cochabamba | Las seis firmaron una carta de intención para evaluar un piloto de ESQUORA. Dijeron que la desconfianza del comprador es lo que más les cuesta vencer. |
+| Promotoras | 6 | Oruro, La Paz y Cochabamba | Las seis firmaron una [carta de intención](../docs/ESQUORA-cartas-de-intencion.pdf) para evaluar un piloto de ESQUORA. Dijeron que la desconfianza del comprador es lo que más les cuesta vencer. |
 
 ## Compradores
 
@@ -38,7 +38,7 @@ No se registró la fecha de cada conversación ni si la persona ya había pagado
 
 Después de esa primera conversación, el equipo habló con promotoras de Oruro, La Paz y Cochabamba. Seis firmaron una carta de intención para evaluar un piloto de ESQUORA. Dijeron que la desconfianza del comprador es lo que más les cuesta vencer, y que usarían ESQUORA si les ayuda a cerrar ventas más rápido y a ofrecer una señal de seguridad.
 
-Las cartas tienen datos personales y no se publican aquí.
+Las seis cartas, firmadas el 24 y el 25 de noviembre de 2026, están en [ESQUORA-cartas-de-intencion.pdf](../docs/ESQUORA-cartas-de-intencion.pdf).
 
 ## Qué se aprende de esto
 
