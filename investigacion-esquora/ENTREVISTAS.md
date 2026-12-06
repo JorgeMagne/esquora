@@ -1,4 +1,4 @@
-# Entrevistas con compradores y promotoras
+# Entrevistas con compradores, inmobiliarias y agentes
 
 Registro de la validación con personas, hecho por el equipo ScaleNova durante el National Startups Hackathon by Stellar (noviembre de 2026).
 
