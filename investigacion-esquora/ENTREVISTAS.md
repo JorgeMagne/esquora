@@ -9,7 +9,7 @@ Fueron conversaciones informales conducidas por Jorge Magne. No se grabaron. Lo 
 | Grupo | Cuántos | Dónde | Resultado |
 | --- | ---: | --- | --- |
 | Personas que piensan comprar o invertir en preventa | 5 | 3 en Oruro y 2 en Santa Cruz | A las cinco les interesó. Cuatro dijeron que usarían ESQUORA para proteger su inversión. La quinta pidió entender mejor cómo funciona antes de decidir. |
-| Promotoras | 6 | Oruro y La Paz | Las seis firmaron una [carta de intención](../docs/ESQUORA-cartas-de-intencion.pdf) para evaluar un piloto de ESQUORA. Dijeron que la desconfianza del comprador es lo que más les cuesta vencer. Otras dos promotoras de Cochabamba dijeron que les interesa. |
+| Inmobiliarias y agentes | 6 | Oruro y La Paz | Las seis firmaron una [carta de intención](../docs/ESQUORA-cartas-de-intencion.pdf) para evaluar un piloto de ESQUORA. Dijeron que la desconfianza del comprador es lo que más les cuesta vencer. Otras dos de Cochabamba dijeron que les interesa. |
 
 ## Compradores
 
@@ -36,7 +36,7 @@ No se registró la fecha de cada conversación ni si la persona ya había pagado
 
 ## Cartas de intención
 
-Después de esa primera conversación, el equipo habló con promotoras de Oruro, La Paz y Cochabamba. Seis promotoras de Oruro y La Paz firmaron una carta de intención para evaluar un piloto de ESQUORA, y otras dos de Cochabamba dijeron que les interesa. Dijeron que la desconfianza del comprador es lo que más les cuesta vencer, y que usarían ESQUORA si les ayuda a cerrar ventas más rápido y a ofrecer una señal de seguridad.
+Después de esa primera conversación, el equipo habló con inmobiliarias y agentes de Oruro, La Paz y Cochabamba. Seis de Oruro y La Paz firmaron una carta de intención para evaluar un piloto de ESQUORA, y otras dos de Cochabamba dijeron que les interesa. Dijeron que la desconfianza del comprador es lo que más les cuesta vencer, y que usarían ESQUORA si les ayuda a cerrar ventas más rápido y a ofrecer una señal de seguridad.
 
 Las seis cartas, firmadas el 24 y el 25 de noviembre de 2026, están en [ESQUORA-cartas-de-intencion.pdf](../docs/ESQUORA-cartas-de-intencion.pdf).
 
@@ -53,7 +53,7 @@ Las seis cartas, firmadas el 24 y el 25 de noviembre de 2026, están en [ESQUORA
 - Son seis conversaciones informales, sin grabación ni citas textuales. Sirven para orientar el producto, no para estimar cuánta gente lo adoptaría.
 - Decir «la usaría» no es lo mismo que depositar. La prueba que falta es ofrecer una reserva real y contar cuántos depositan.
 - Las cartas de intención expresan disposición a evaluar un piloto. No son contratos ni clientes.
-- Los compradores entrevistados son de Oruro y Santa Cruz. Las promotoras con carta son de Oruro y La Paz.
+- Los compradores entrevistados son de Oruro y Santa Cruz. Las inmobiliarias y agentes con carta son de Oruro y La Paz.
 
 ## Preguntas para la siguiente ronda
 
