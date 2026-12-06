@@ -259,12 +259,12 @@ La cuenta del mercado, para departamentos en preventa en toda Bolivia:
 | Factor | Valor | Origen |
 | --- | ---: | --- |
 | Compras al año con adelanto antes de la entrega | Unas 2.100 | 7.029 departamentos más cada año entre los censos 2012 y 2024, con 30 % comprados en preventa |
-| Adelanto medio | USD 12.200 | 20 % de un precio mediano de USD 61.000 en 277 anuncios |
+| Adelanto medio | USD 12.200 | 20 % de USD 61.000, un precio por debajo de la mediana de 277 anuncios |
 | Adelantos al año | USD 25,7 millones | 7.029 × 30 % × USD 61.000 × 20 % |
 | Ingreso anual potencial, solo con la inicial | USD 256.200 | 2.100 × USD 12.200 × 1 % |
 | Ingreso anual potencial, con toda la compra por hitos | USD 1.281.000 | 2.100 × USD 61.000 × 1 % |
 
-Son estimaciones del equipo y cuentan solo departamentos. Terrenos, casas y lotes se suman aparte. [Supuestos y cálculo](investigacion-esquora/RESERVAS-INICIALES-Y-PERJUICIO-2026-11-21.md) · [Cuantificación nacional](investigacion-esquora/CUANTIFICACION-NACIONAL-ANTICIPOS.md)
+Son estimaciones del equipo y cuentan solo departamentos. Terrenos, casas y lotes se suman aparte. [Supuestos y cálculo](investigacion-esquora/RESERVAS-INICIALES-Y-PERJUICIO-2026-11-21.md) · [Cuantificación nacional](investigacion-esquora/CUANTIFICACION-NACIONAL-ANTICIPOS.md) · [Cálculo completo con dos métodos y sus fuentes, en inglés](investigacion-esquora/MARKET-SIZING.md)
 
 **Dos cifras del problema que miden cosas distintas.** Los **USD 3,1 millones al año** son un escenario del equipo sobre adelantos de viviendas y lotes expuestos a incumplimientos, construido desde las restituciones que reporta Defensa del Consumidor. Los **USD 12 millones** son el perjuicio que una sola investigación en Santa Cruz estimó en 2025, acumulado en varios proyectos y años. La segunda no es anual ni forma parte de la primera, y no se suman. [Cálculo y fuentes](investigacion-esquora/RESERVAS-INICIALES-Y-PERJUICIO-2026-11-21.md)
 
