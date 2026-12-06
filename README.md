@@ -277,14 +277,14 @@ Son estimaciones del equipo y cuentan solo departamentos. Terrenos, casas y lote
 
 **La comisión en una devolución.** La comisión se cobra cuando el dinero llega a su destino, también cuando vuelve al comprador. En ese caso el comprador recupera el 98,7 % de su adelanto y conoce ese importe antes de depositar.
 
-## Validación con compradores y una promotora
+## Validación con compradores y promotoras
 
 Conversaciones del equipo con personas reales, en noviembre de 2026.
 
 | Grupo | Cuántos | Dónde | Resultado |
 | --- | ---: | --- | --- |
 | Personas que piensan comprar o invertir en preventa | 5 | 3 en Oruro y 2 en Santa Cruz | A las cinco les interesó. Cuatro dijeron que usarían ESQUORA para proteger su inversión. La quinta pidió entender mejor cómo funciona antes de decidir. |
-| Promotoras | 1 | La Paz | Le interesó. Quiere conocer el proceso y probar la aplicación. |
+| Promotoras | 6 | Oruro, La Paz y Cochabamba | Las seis firmaron una carta de intención para evaluar un piloto de ESQUORA. Dijeron que la desconfianza del comprador es lo que más les cuesta vencer. |
 
 El perfil de cada persona, qué busca y qué le preocupa están en las [notas de las entrevistas](investigacion-esquora/ENTREVISTAS.md).
 
@@ -367,7 +367,7 @@ Dónde está el trabajo de cada área:
 ## Documentación del proyecto
 
 - [Pitch deck en PDF](docs/ESQUORA-Pitch-Deck.pdf). Las 19 láminas de la presentación.
-- [Entrevistas con compradores y una promotora](investigacion-esquora/ENTREVISTAS.md). Qué se preguntó y qué respondieron.
+- [Entrevistas con compradores y promotoras](investigacion-esquora/ENTREVISTAS.md). Qué se preguntó y qué respondieron.
 - [Contrato de dirección](CONTRATO-DE-DIRECCION.md) y [modelo ejecutable de referencia](scripts/referencia/contrato-direccion.ts). Reglas de la reserva y escenarios de aceptación.
 - [Guía visual](DESIGN.md) y [maqueta aprobada de Mi compra](diseno/maquetas/compra.html). Dirección de diseño y referencia de interfaz.
 - [Definición de producto](PRODUCT.md) y [plan técnico de la fase inicial](PLAN.md). Antecedentes, experimentos y decisiones de implementación.

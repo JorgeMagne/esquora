@@ -1,4 +1,4 @@
-# Entrevistas con compradores y una promotora
+# Entrevistas con compradores y promotoras
 
 Registro de la validación con personas, hecho por el equipo ScaleNova durante el National Startups Hackathon by Stellar (noviembre de 2026).
 
@@ -9,7 +9,7 @@ Fueron conversaciones informales conducidas por Jorge Magne. No se grabaron. Lo 
 | Grupo | Cuántos | Dónde | Resultado |
 | --- | ---: | --- | --- |
 | Personas que piensan comprar o invertir en preventa | 5 | 3 en Oruro y 2 en Santa Cruz | A las cinco les interesó. Cuatro dijeron que usarían ESQUORA para proteger su inversión. La quinta pidió entender mejor cómo funciona antes de decidir. |
-| Promotoras | 1 | La Paz | Le interesó. Quiere conocer el proceso y probar la aplicación para saber si le conviene y si no le hace perder dinero ni clientes. |
+| Promotoras | 6 | Oruro, La Paz y Cochabamba | Las seis firmaron una carta de intención para evaluar un piloto de ESQUORA. Dijeron que la desconfianza del comprador es lo que más les cuesta vencer. |
 
 ## Compradores
 
@@ -23,7 +23,7 @@ Fueron conversaciones informales conducidas por Jorge Magne. No se grabaron. Lo 
 
 No se registró la fecha de cada conversación ni si la persona ya había pagado antes un adelanto en preventa.
 
-## Promotora
+## Primera promotora entrevistada
 
 | Campo | Registro |
 | --- | --- |
@@ -33,6 +33,12 @@ No se registró la fecha de cada conversación ni si la persona ya había pagado
 | Qué pidió | Conocer mejor el producto y el proceso. Cuando la aplicación esté lista, probarla para saber si le conviene y comprobar que no le haga perder dinero ni clientes. |
 | Tipo de empresa, tamaño y proyectos en preventa | No registrado. |
 | Mensaje escrito de interés en un piloto | Pendiente de pedir. Se adjunta aquí sin datos personales cuando llegue. |
+
+## Cartas de intención
+
+Después de esa primera conversación, el equipo habló con promotoras de Oruro, La Paz y Cochabamba. Seis firmaron una carta de intención para evaluar un piloto de ESQUORA. Dijeron que la desconfianza del comprador es lo que más les cuesta vencer, y que usarían ESQUORA si les ayuda a cerrar ventas más rápido y a ofrecer una señal de seguridad.
+
+Las cartas tienen datos personales y no se publican aquí.
 
 ## Qué se aprende de esto
 
@@ -46,8 +52,8 @@ No se registró la fecha de cada conversación ni si la persona ya había pagado
 
 - Son seis conversaciones informales, sin grabación ni citas textuales. Sirven para orientar el producto, no para estimar cuánta gente lo adoptaría.
 - Decir «la usaría» no es lo mismo que depositar. La prueba que falta es ofrecer una reserva real y contar cuántos depositan.
-- La promotora es un contacto cercano y todavía no hay un compromiso escrito suyo.
-- Las tres ciudades no coinciden con una sola plaza: los compradores son de Oruro y Santa Cruz y la promotora es de La Paz.
+- Las cartas de intención expresan disposición a evaluar un piloto. No son contratos ni clientes.
+- Los compradores entrevistados son de Oruro y Santa Cruz. Las promotoras con carta son de Oruro, La Paz y Cochabamba.
 
 ## Preguntas para la siguiente ronda
 
